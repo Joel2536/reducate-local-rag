@@ -1,0 +1,26 @@
+﻿rank,name,city,state,type,whitespace_flag,nirf_univ,nirf_engg,naac_grade,naac_cgpa,naac_year,pts_nirf_30,pts_naac_25,pts_whitespace_20,pts_engg_15,pts_type_10,total_score,notes
+1,UPES Dehradun,Dehradun,Uttarakhand,State Private,Yes,#45,#43,A,3.02,2021,30,24,20,15,10,99,"Cycle 2 declared 01-03-2021 (renewal cliff); 14,064 students (NIRF 2025)"
+2,Chitkara University,Rajpura,Punjab,State Private,Yes,#78,#89,A+,3.26,2021,30,22,20,15,10,97,Cycle 1 declared 07-09-2021 (due Sep 2026); border of A+ (3.26)
+3,Graphic Era (Deemed to be University),Dehradun,Uttarakhand,Deemed-to-be,Yes,#48,#52,A+,3.29,2022,30,20,20,15,6,91,Cycle 2 declared 23-08-2022 (due Aug 2027); jumped 50 Univ spots since 2021
+4,MIT World Peace University (MIT-WPU),Pune,Maharashtra,State Private,Yes,151-200,101-150,None,,,24,21,20,13,10,88,"Not on NAAC Aug 14, 2025 valid list; Pharmacy #70 (NIRF 2025)"
+5,Anurag University,Hyderabad,Telangana,State Private,Yes,151-200,101-150,None,,,24,21,20,13,10,88,Est. 2020; not on NAAC Aug 2025 list (Engg school cites A); Pharmacy #72
+6,Mahindra University,Hyderabad,Telangana,State Private,Yes,Unlisted,101-150,None,,,24,21,20,13,10,88,Est. 2020; Engg band 101-150; no NAAC record yet
+7,Chandigarh University,Mohali,Punjab,State Private,Yes,#19,#31,A+,3.28,2019,20,22,20,15,10,87,"Cycle 1 declared 09-09-2019 (overdue renewal); 34,261 students (NIRF 2025)"
+8,Lovely Professional University (LPU),Phagwara,Punjab,State Private,Yes,#31,#48,A++,3.68,2023,30,12,20,15,10,87,Cycle 1 declared 12-08-2023; large scale and strong NIRF presence
+9,Jain (Deemed-to-be University),Bengaluru,Karnataka,Deemed-to-be,Yes,#62,#84,A++,3.71,2021,30,16,20,15,6,87,"Cycle 2 declared 06-12-2021 (due Dec 2026); 22,242 students"
+10,PES University,Bengaluru,Karnataka,State Private,Yes,151-200,101-150,A+,3.34,2023,24,18,20,13,10,85,Cycle 1 declared 06-10-2023; strong Bengaluru computing brand
+11,Sathyabama Institute of Sci & Tech,Chennai,Tamil Nadu,Deemed-to-be,Yes,#53,#67,A++,3.73,,30,11,20,15,6,82,"Cycle 3 (date unverified in snippet); 16,658 students"
+12,Vel Tech Chennai,Chennai,Tamil Nadu,Deemed-to-be,Yes,101-150,#87,A++,3.53,2023,27,12,20,15,6,80,"Cycle 2 declared 07-02-2023; 9,678 students; Innovation 11-50"
+13,REVA University,Bengaluru,Karnataka,State Private,Yes,151-200,201-300,A+,3.3,,24,17,20,8,10,79,Cycle 1 (date unverified in snippet); Engg band 201-300
+14,C.V. Raman Global University,Bhubaneswar,Odisha,State Private,No,101-150,#95,None,,,27,21,5,15,10,78,Prior college NAAC expired Dec 2019; Odisha has existing partner
+15,Manipal University Jaipur,Jaipur,Rajasthan,State Private,No,#58,#58,A+,3.28,,30,17,5,15,10,77,"14,206 students; Rajasthan has 2 existing CodingPro partners"
+16,Shoolini University,Solan,Himachal Pradesh,State Private,Yes,#69,Unlisted,A+,3.33,2024,30,14,20,3,10,77,"Cycle 2 declared 21-11-2024; 6,000+ students; Engg rank unconfirmed"
+17,Symbiosis International (SIU),Pune,Maharashtra,Deemed-to-be,Yes,#24,#46,A++,3.56,2022,20,14,20,15,6,75,Cycle 3 declared 20-12-2022 (due Dec 2027); strong brand equity
+18,Galgotias University,Greater Noida,Uttar Pradesh,State Private,No,101-150,101-150,A+,3.37,2022,27,20,5,13,10,75,Cycle 1 declared 16-08-2022; UP has 1 existing partner
+19,Uttaranchal University,Dehradun,Uttarakhand,State Private,Yes,Unlisted,201-300,A+,3.3,2022,16,20,20,8,10,74,Cycle 1 declared 11-01-2022 (due Jan 2027); Pharmacy #75
+20,Alliance University,Bengaluru,Karnataka,State Private,Yes,151-200,Unlisted,A+,3.26,2024,24,14,20,3,10,71,"Cycle 1 declared 12-11-2024; 2,575 UG Engg students (NIRF 2025)"
+21,Kalasalingam Academy (KARE),Krishnankoil,Tamil Nadu,Deemed-to-be,Yes,#28,#33,A++,3.51,2024,20,8,20,15,6,69,Cycle 3 declared 14-02-2024; borderline A++ (3.51)
+22,Sharda University,Greater Noida,Uttar Pradesh,State Private,No,#87,Unlisted,A,3.27,2023,30,20,5,3,10,68,"NAAC Aug 2025 sheet lists A (3.27, 17-01-2023); website claims A+"
+23,Bharati Vidyapeeth,Pune,Maharashtra,Deemed-to-be,Yes,#59,Unlisted,A++,3.6,2024,30,8,20,3,6,67,Cycle 4 declared 08-11-2024; multidisciplinary deemed university
+24,SRMIST Chennai,Chennai,Tamil Nadu,Deemed-to-be,Yes,#11,#14,A++,3.58,2024,12,8,20,15,6,61,"Cycle 4 declared 16-06-2024; 60,113 students; likely in-house AI labs"
+25,Parul University,Vadodara,Gujarat,State Private,No,101-150,Unlisted,A++,3.55,,27,11,5,3,10,56,"Gujarat has 5 existing partners; Innovation #11, Pharmacy #41"
