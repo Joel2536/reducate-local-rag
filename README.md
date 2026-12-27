@@ -21,15 +21,14 @@ This repository contains:
 ## Quick Start (Reproduce Parts A, B & C)
 
 ```bash
-git clone [https://github.com/Joel2536/reducate-local-rag.git](https://github.com/Joel2536/reducate-local-rag.git)
-cd reducate-local-rag
+git clone https://github.com/Joel2536/reducate-local-rag.gitcd reducate-local-rag
 python -m pip install -r requirements.txt
 
 # Pull strictly < 4B models
 ollama pull nomic-embed-text
 ollama pull llama3.2:3b
 
-# Place the 157-page AICTE AI&DS PDF at data/aicte_ai_ds.pdf, then index (default demo config)
+# 157-page AICTE PDF (local only — add before running ingest.py).
 python ingest.py --chunk-size 900 --overlap 150
 
 # Run a live query
@@ -117,7 +116,7 @@ Same 25 questions (`10` easy, `10` hard, `5` unanswerable), same model (`llama3.
 4. **MIT World Peace University (MIT-WPU)** (Maharashtra, State Private) — **88/100** *(tied)* | Univ `151–200`, Engg `101–150`, NAAC pending *(disclosure: author's home university; ranked strictly by script)*
 5. **Anurag University** (Telangana, State Private) — **88/100** *(tied)* | Univ `151–200`, Engg `101–150`, NAAC pending (`Mahindra University` tied #6 at `88`)
 
-**Sensitivity check (penalizing missing NAAC):** Top 3 stay identical (`UPES 99`, `Chitkara 97`, `Graphic Era 91`); `Chandigarh University (87)`, `LPU (87)`, and `Jain (87)` replace unaccredited/pending ties in the Top 5.
+**Sensitivity check (penalizing missing NAAC):** Top 3 stay identical (`UPES 99`, `Chitkara 97`, `Graphic Era 91`); `Chandigarh University (#4, 87)` and `LPU (#5, 87)` enter the Top 5 (`Jain` is also tied at `87` at #6 by tie-breaker).
 
 **Data caveats:** NAAC began transitioning toward Binary Accreditation in June 2024, so absent university entries do not prove non-accreditation. Sharda University's website cites `A+` while the Aug 2025 NAAC file lists `A (3.27)`; Anurag's Engineering school lists `A` while the university record is absent.
 
