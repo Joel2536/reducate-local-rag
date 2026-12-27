@@ -1,0 +1,177 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech/B.E. in CSE (AI&DS)?",
+    "expected_answer": "163 credits (minor variation is allowed as per need of the respective disciplines).",
+    "expected_pages": [15]
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "How many credits is 1 hour of Practical (P) per week worth?",
+    "expected_answer": "0.5 Credit (and 2 hours of Practical per week equals 1 Credit).",
+    "expected_pages": [15]
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "Who are the two members listed on the Committee for Model Curriculum?",
+    "expected_answer": "Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad).",
+    "expected_pages": [7, 9]
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "In which council meeting number and on what date did AICTE approve the package of measures including Revision of Curriculum, Mandatory Internship, and Student Induction Program?",
+    "expected_answer": "49th council meeting held on 14.03.2017.",
+    "expected_pages": [7]
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What is the duration of the mandatory Induction Program offered right at the start of the first year?",
+    "expected_answer": "Three-week duration.",
+    "expected_pages": [20]
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "How many Professional Elective Courses [PE] and total PE credits are required?",
+    "expected_answer": "6 Professional Elective Courses and 18 credits.",
+    "expected_pages": [15, 18]
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "How many Open Elective Courses [OE] and total OE credits are required?",
+    "expected_answer": "5 Open Elective Courses and 15 credits.",
+    "expected_pages": [15, 19]
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "According to the Table of Contents, what printed page range does Semester IV cover?",
+    "expected_answer": "Printed pages 86 to 99.",
+    "expected_pages": [11]
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "What is the suggestive weightage of Internal Assessment versus End Semester Exam for Theory Courses?",
+    "expected_answer": "40% Internal Assessment and 60% End Semester Exam.",
+    "expected_pages": [21]
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What letter grade is assigned for marks in the range 81-90?",
+    "expected_answer": "AB/A.",
+    "expected_pages": [21]
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "Compare the Theory and Practical evaluation schemes: how do their Internal Assessment and End Semester weightages differ, and what minimum score is required to pass?",
+    "expected_answer": "Theory is 40% Internal / 60% End Semester, whereas Practical is 60% Internal / 40% End Semester. In both, students must obtain at least 40% marks individually in both internal assessment and end semester exams to pass.",
+    "expected_pages": [21]
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "Which single Employment Enhancement Course [EEC] carries the highest credits, in which semester is it offered, and what percentage of the 16 total EEC credits does it represent?",
+    "expected_answer": "EEC402 Project - II in Semester VIII carries 7 credits, which is 43.75% of the 16 total EEC credits.",
+    "expected_pages": [19]
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "In the Program Core Courses [PC] section, the credit count in the header differs from the table total and the program summary table. What are the two numbers, and which matches the actual sum of the 16 courses?",
+    "expected_answer": "The header on PDF Page 17 states 55 credits, whereas the table total on PDF Page 18 and summary table on PDF Page 15 state 54 credits. The sum of the 16 listed courses is 54 credits.",
+    "expected_pages": [15, 17, 18]
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "List all three mandatory non-credit Audit Courses [AU] with their course codes and semesters, and explain how this table differs from the Audit Courses row in the credit breakup table.",
+    "expected_answer": "AU101 Sports and Yoga (Semester I), AU202 Environmental Science (Semester IV), and AU301 Indian Constitution (Semester V), all 0 credits. The summary table on PDF Page 15 mentions only Environmental Sciences and Indian Constitution and omits Sports and Yoga.",
+    "expected_pages": [15, 20]
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "The course coding rule states that odd suffixes are for odd semesters and even suffixes are for even semesters. Identify any course in the HS, BS, ES, PC, or EEC tables that breaks this odd/even rule.",
+    "expected_answer": "EEC202 Independent Project has an even suffix (202) but is scheduled in Semester III (an odd semester).",
+    "expected_pages": [16, 19]
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "Using the definition of credit (L=1, T=1, P=0.5 per hour/week), verify the credit totals for PC303 Introduction to IoT and Embedded Computing and BS101 Physics-I.",
+    "expected_answer": "PC303 (3-0-3): 3 + 0 + (3 x 0.5) = 4.5 credits, matching the listed 4.5. BS101 (3-1-3): 3 + 1 + (3 x 0.5) = 5.5 credits, matching the listed 5.5.",
+    "expected_pages": [15, 17, 18]
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "List all three mandatory items under Mandatory Visits/Workshop/Expert Lectures, including their required frequency or timing.",
+    "expected_answer": "(a) One industrial visit every semester for each branch; (b) One-week workshop during the winter break after the fifth semester on professional/industry/entrepreneurial orientation; (c) At least one expert lecture per semester for each branch from domain-specific industry.",
+    "expected_pages": [20]
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "Which Humanities & Social Science [HS] course has 0 lecture hours, 0 tutorial hours, and 2 practical hours per week, what semester is it in, and how many credits is it?",
+    "expected_answer": "HS104 Design Thinking (L=0, T=0, P=2), Semester II, 1 credit.",
+    "expected_pages": [16]
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "How are mid-semester tests counted in internal assessment, and what is the difference between the FF/F grade and the FR grade?",
+    "expected_answer": "Internal assessment uses the two best out of three mid-semester tests (plus quizzes, assignments, class performance, attendance, viva-voce, and lab record). FF/F means fail due to obtained marks below cutoff (<40), while FR means fail due to shortage of attendance requiring the student to repeat the course.",
+    "expected_pages": [21]
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "How many Engineering Science [ES] courses and total ES credits are offered in Semester I, Semester II, and Semester III respectively?",
+    "expected_answer": "Semester I: 2 courses, 8 credits (ES101: 5, ES103: 3); Semester II: 2 courses, 8 credits (ES102: 5, ES104: 3); Semester III: 2 courses, 6 credits (ES201: 3, ES203: 3).",
+    "expected_pages": [17]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "question": "What exact minimum attendance percentage is required to avoid receiving an FR grade?",
+    "expected_answer": "I cannot find this in the provided document.",
+    "expected_pages": []
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "question": "What annual tuition fee and hostel accommodation fee are recommended for this B.Tech AI&DS program?",
+    "expected_answer": "I cannot find this in the provided document.",
+    "expected_pages": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "question": "What minimum CGPA is required for campus placements and what is the expected starting salary package?",
+    "expected_answer": "I cannot find this in the provided document.",
+    "expected_pages": []
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "question": "What specific NVIDIA GPU VRAM and laptop RAM specs are mandated for students in this program?",
+    "expected_answer": "I cannot find this in the provided document.",
+    "expected_pages": []
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "question": "What monthly stipend amount is guaranteed during Summer Internship - I (EEC301) and Summer Internship - II (EEC403)?",
+    "expected_answer": "I cannot find this in the provided document.",
+    "expected_pages": []
+  }
+]
