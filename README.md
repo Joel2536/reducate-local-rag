@@ -10,25 +10,26 @@ This repository contains:
 
 ## Hardware & Local Models (Strict `< 4B` Compliance)
 
-* **Machine:** Lenovo Legion Slim 7, Windows, Python 3.13, local Ollama server
-* **Embedding model:** `nomic-embed-text:latest` (~137M params, 274 MB on disk, `308.7 MB` VRAM loaded)
-* **Generation model:** `llama3.2:3b` (3.21B params, 2.0 GB on disk, `2,436.4 MB` VRAM loaded)
-* **Combined VRAM (`ollama ps` / `/api/ps`):** `2,745.1 MB` (~2.68 GiB), `100% GPU`
-* **Note:** Another model (`qwen3.5:9b`) exists on disk from prior local testing, so `ollama ps` was used to verify that only `nomic-embed-text:latest` and `llama3.2:3b` were loaded during all indexing, querying, and benchmark runs.
+- **Machine:** Lenovo Legion Slim 7, Windows, Python 3.13, local Ollama server
+- **Embedding model:** `nomic-embed-text:latest` (~137M params, 274 MB on disk, `308.7 MB` VRAM loaded)
+- **Generation model:** `llama3.2:3b` (3.21B params, 2.0 GB on disk, `2,436.4 MB` VRAM loaded)
+- **Combined VRAM (`ollama ps` / `/api/ps`):** `2,745.1 MB` (~2.68 GiB), `100% GPU`
+- **Note:** Another model (`qwen3.5:9b`) exists on disk from prior local testing, so `ollama ps` was used to verify that only `nomic-embed-text:latest` and `llama3.2:3b` were loaded during all indexing, querying, and benchmark runs.
 
 ---
 
 ## Quick Start (Reproduce Parts A, B & C)
 
 ```bash
-git clone https://github.com/Joel2536/reducate-local-rag.gitcd reducate-local-rag
+git clone [https://github.com/Joel2536/reducate-local-rag.git](https://github.com/Joel2536/reducate-local-rag.git)
+cd reducate-local-rag
 python -m pip install -r requirements.txt
 
 # Pull strictly < 4B models
 ollama pull nomic-embed-text
 ollama pull llama3.2:3b
 
-# 157-page AICTE PDF (local only — add before running ingest.py).
+# Place the 157-page AICTE PDF at data/aicte_ai_ds.pdf (local only — add before running ingest.py)
 python ingest.py --chunk-size 900 --overlap 150
 
 # Run a live query
@@ -49,9 +50,9 @@ python score_universities.py
 
 ## Source Document Note
 
-* **File:** `data/aicte_ai_ds.pdf` (157 pages, 1,869,254 bytes, 163 total credits)
-* **Page-number offset:** PDF page numbers run **+1 ahead** of printed footer numbers (e.g., PDF Page 15 = printed page 14). All citations in `questions.json` and `ask.py` use 1-indexed **PDF page numbers**.
-* **Built-in PDF quirks used in hard test questions:** Program Core header says `55` credits (PDF p. 17) while the table total and summary equal `54` (PDF pp. 15, 18); `EEC202` uses an even suffix in odd Semester III (PDF p. 19); summary table omits `AU101 Sports and Yoga` from Audit Courses (PDF pp. 15 vs. 20).
+- **File:** `data/aicte_ai_ds.pdf` (157 pages, 1,869,254 bytes, 163 total credits)
+- **Page-number offset:** PDF page numbers run **+1 ahead** of printed footer numbers (e.g., PDF Page 15 = printed page 14). All citations in `questions.json` and `ask.py` use 1-indexed **PDF page numbers**.
+- **Built-in PDF quirks used in hard test questions:** Program Core header says `55` credits (PDF p. 17) while the table total and summary equal `54` (PDF pp. 15, 18); `EEC202` uses an even suffix in odd Semester III (PDF p. 19); summary table omits `AU101 Sports and Yoga` from Audit Courses (PDF pp. 15 vs. 20).
 
 ---
 
@@ -104,10 +105,10 @@ Same 25 questions (`10` easy, `10` hard, `5` unanswerable), same model (`llama3.
 
 ## Part C: 25 Indian Private Universities Scoring Model
 
-* **Data baseline:** **NIRF 2025** rankings (latest official release; NIRF 2026 remained pending as of late December 2026) and **NAAC valid-accreditation records** (August 14, 2025 file).
-* **Existing partners excluded (11 total across 6 states):** CodingPro partners (`JG University`, `Jaipur National University`, `SAM Global University`, `Jagadguru Kripalu University`, `NIILM University`, `Sanskriti University`, `Bhagwan Mahavir University`, `Rai University`, `Vidhyadeep University`, `Madhav University`) and Reducate.ai partner (`Gandhinagar University`).
-* **Weights (100 pts):** NIRF Elevation Headroom (`30`) · NAAC Urgency & Headroom (`25`) · State Whitespace (`20`) · Engineering Credibility (`15`) · Governance Agility (`10`).
-* **Scope:** 25 universities (`17` State Private, `8` Deemed-to-be) across `11` states. Full breakdown in `universities_scored.csv`.
+- **Data baseline:** **NIRF 2025** rankings (latest official release; NIRF 2026 remained pending as of late December 2026) and **NAAC valid-accreditation records** (August 14, 2025 file).
+- **Existing partners excluded (11 total across 6 states):** CodingPro partners (`JG University`, `Jaipur National University`, `SAM Global University`, `Jagadguru Kripalu University`, `NIILM University`, `Sanskriti University`, `Bhagwan Mahavir University`, `Rai University`, `Vidhyadeep University`, `Madhav University`) and Reducate.ai partner (`Gandhinagar University`).
+- **Weights (100 pts):** NIRF Elevation Headroom (`30`) · NAAC Urgency & Headroom (`25`) · State Whitespace (`20`) · Engineering Credibility (`15`) · Governance Agility (`10`).
+- **Scope:** 25 universities (`17` State Private, `8` Deemed-to-be) across `11` states. Full breakdown in `universities_scored.csv`.
 
 **Top 5 Targets:**
 1. **UPES Dehradun** (Uttarakhand, State Private) — **99/100** | NIRF Univ `#45`, Engg `#43`, NAAC `A` (3.02, Mar 2021 renewal cliff)
@@ -136,5 +137,5 @@ reducate-local-rag/
 ├── universities_scored.csv    # Part C ranked prospect list (25 universities)
 ├── requirements.txt           # pypdf, numpy, requests, psutil
 └── data/
-    └── aicte_ai_ds.pdf        # 157-page official AICTE AI&DS curriculum PDF
+    └── aicte_ai_ds.pdf        # 157-page AICTE PDF (local only — not uploaded)
 ```
