@@ -1,0 +1,67 @@
+﻿run_label,llm_model,chunk_size,top_k,id,category,question,expected_answer,expected_pages,model_answer,cited_pages,retrieved_pages,top_sim_score,retrieval_hit,refused_flag,wall_latency_s,ollama_load_s,eval_tokens,tok_per_s,python_ram_mb,ollama_total_mb,ollama_vram_mb,manual_correct_0_1,manual_hallucinated_0_1,notes
+baseline_chunk900,llama3.2:3b,900,4,E01,easy,What is the total number of credits proposed for the four-year B.Tech/B.E. in CSE (AI&DS)?,163 credits (minor variation is allowed as per need of the respective disciplines).,15,163 [Page 15],15,"15,17,25,72",0.792,YES,NO,4.7,0.009,7,107.5,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E02,easy,How many credits is 1 hour of Practical (P) per week worth?,0.5 Credit (and 2 hours of Practical per week equals 1 Credit).,15,"According to Passage 1 [Page 15], 1 hour of Practical (P) per week is worth 0.5 Credit.",15,"15,18,21,27",0.655,YES,NO,4.92,0.009,29,98.2,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E03,easy,Who are the two members listed on the Committee for Model Curriculum?,"Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad).","7,9",Prof. Rajat Moona of IIT Bhilai and Prof. Uday B. Desai of IIT Hyderabad. [Page 2],2,"5,7,9",0.72,YES,NO,4.91,0.009,32,99.0,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E04,easy,"In which council meeting number and on what date did AICTE approve the package of measures including Revision of Curriculum, Mandatory Internship, and Student Induction Program?",49th council meeting held on 14.03.2017.,7,"AICTE approved the package of measures in its 49th council meeting, held on 14th March 2017. [Page 147]",147,"7,20,147",0.771,YES,NO,5.0,0.009,32,98.0,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E05,easy,What is the duration of the mandatory Induction Program offered right at the start of the first year?,Three-week duration.,20,The duration of the mandatory Induction Program is three weeks. [Page 20],20,"5,20,147",0.714,YES,NO,4.82,0.012,18,99.7,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E06,easy,How many Professional Elective Courses [PE] and total PE credits are required?,6 Professional Elective Courses and 18 credits.,"15,18","According to Passage 1 [Page 18], there are 6 Professional Elective Courses [PE] and a total of 18 credits.
+
+Also, according to Passage 4 [Page 19], there are 5 Open Elective Courses, but it does not mention Professional Elective Courses.","18,19","18,19,117,121",0.86,YES,NO,5.26,0.008,61,95.3,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E07,easy,How many Open Elective Courses [OE] and total OE credits are required?,5 Open Elective Courses and 15 credits.,"15,19","According to Passage 1 [Page 19], there are 5 Open Elective Courses [OE] and 15 total OE credits.
+
+According to Passage 2 [Page 19], the same information is confirmed: 5 Open Elective Courses [OE] and 15 total OE credits.
+
+There is no additional information in the passages to alter this answer.",19,"18,19,121",0.783,YES,NO,5.53,0.009,74,95.1,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E08,easy,"According to the Table of Contents, what printed page range does Semester IV cover?",Printed pages 86 to 99.,11,I cannot find this in the provided document.,,"19,21,27",0.71,NO,YES,4.84,0.01,10,103.1,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E09,easy,What is the suggestive weightage of Internal Assessment versus End Semester Exam for Theory Courses?,40% Internal Assessment and 60% End Semester Exam.,21,I cannot find this in the provided document.,,"20,21,47",0.704,YES,YES,4.74,0.011,10,102.8,53.4,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,E10,easy,What letter grade is assigned for marks in the range 81-90?,AB/A.,21,AB/A [Page 21],21,"15,16,21",0.784,YES,NO,4.74,0.009,8,105.7,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H01,hard,"Compare the Theory and Practical evaluation schemes: how do their Internal Assessment and End Semester weightages differ, and what minimum score is required to pass?","Theory is 40% Internal / 60% End Semester, whereas Practical is 60% Internal / 40% End Semester. In both, students must obtain at least 40% marks individually in both internal assessment and end semester exams to pass.",21,"According to the passages, the Theory and Practical evaluation schemes differ in their Internal Assessment and End Semester weightages.
+
+For Theory Courses, the Internal Assessment weightage is not explicitly stated, but the End Semester Exam weightage is 60%. 
+
+For Practical Courses, the Internal Assessment weightage is 60%, and the End Semester Exam weightage is 40%.
+
+To pass, a student must obtain at least 40% marks individually in both Internal Assessment and End Semester exams.",,"20,21,72",0.742,YES,NO,5.7,0.01,96,94.9,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H02,hard,"Which single Employment Enhancement Course [EEC] carries the highest credits, in which semester is it offered, and what percentage of the 16 total EEC credits does it represent?","EEC402 Project - II in Semester VIII carries 7 credits, which is 43.75% of the 16 total EEC credits.",19,"EEC 403 Summer Internship - II carries the highest credits, which is 3 credits. It is offered in Semester VII. It represents 18.75% of the 16 total EEC credits. [Page 99]",99,"15,19,99,122",0.698,YES,NO,5.25,0.009,49,96.3,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H03,hard,"In the Program Core Courses [PC] section, the credit count in the header differs from the table total and the program summary table. What are the two numbers, and which matches the actual sum of the 16 courses?","The header on PDF Page 17 states 55 credits, whereas the table total on PDF Page 18 and summary table on PDF Page 15 state 54 credits. The sum of the 16 listed courses is 54 credits.","15,17,18","The two numbers are 55 and 22. The actual sum of the 16 courses is 55, which matches the Program Summary Table.",,"17,18,80",0.761,YES,NO,4.96,0.012,30,97.5,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H04,hard,"List all three mandatory non-credit Audit Courses [AU] with their course codes and semesters, and explain how this table differs from the Audit Courses row in the credit breakup table.","AU101 Sports and Yoga (Semester I), AU202 Environmental Science (Semester IV), and AU301 Indian Constitution (Semester V), all 0 credits. The summary table on PDF Page 15 mentions only Environmental Sciences and Indian Constitution and omits Sports and Yoga.","15,20","The three mandatory non-credit Audit Courses [AU] with their course codes and semesters are:
+
+1. AU101 Sports and Yoga (I semester)
+2. AU202 Environmental Science (IV semester)
+3. AU301 Indian Constitution (V semester)
+
+The table differs from the Audit Courses row in the credit breakup table in that the credit values are explicitly stated for each course in the table, whereas in the credit breakup table, the total credits for Audit Courses are listed as 0, with no individual course credits specified.",,"5,15,20,108",0.748,YES,NO,5.7,0.009,106,95.1,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H05,hard,"The course coding rule states that odd suffixes are for odd semesters and even suffixes are for even semesters. Identify any course in the HS, BS, ES, PC, or EEC tables that breaks this odd/even rule.",EEC202 Independent Project has an even suffix (202) but is scheduled in Semester III (an odd semester).,"16,19","The course EEC301 Summer Internship - I has an odd suffix ""I"" but is listed under the semester ""V"" which is an even semester.",,"15,16,19",0.747,YES,NO,5.05,0.009,33,95.8,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H06,hard,"Using the definition of credit (L=1, T=1, P=0.5 per hour/week), verify the credit totals for PC303 Introduction to IoT and Embedded Computing and BS101 Physics-I.","PC303 (3-0-3): 3 + 0 + (3 x 0.5) = 4.5 credits, matching the listed 4.5. BS101 (3-1-3): 3 + 1 + (3 x 0.5) = 5.5 credits, matching the listed 5.5.","15,17,18","To verify the credit totals, we need to calculate the total number of hours/weeks for each course.
+
+For PC303 Introduction to IoT and Embedded Computing:
+L = 3 hours/week, T = 0 hours/week, P = 3 hours/week
+Total hours/weeks = L + T + P = 3 + 0 + 3 = 6 hours/weeks
+Credit total = 6 hours/weeks / 0.5 per hour/week = 12 credits
+
+For BS101 Physics-I:
+L = 3 hours/week, T = 0 hours/week, P = 3 hours/week
+Total hours/weeks = L + T + P = 3 + 0 + 3 = 6 hours/weeks
+Credit total = 6 hours/weeks / 0.5 per hour/week = 12 credits",,"80,81,104,105",0.784,NO,NO,6.46,0.009,181,94.4,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H07,hard,"List all three mandatory items under Mandatory Visits/Workshop/Expert Lectures, including their required frequency or timing.",(a) One industrial visit every semester for each branch; (b) One-week workshop during the winter break after the fifth semester on professional/industry/entrepreneurial orientation; (c) At least one expert lecture per semester for each branch from domain-specific industry.,20,"Here are the three mandatory items under Mandatory Visits/Workshop/Expert Lectures:
+
+1. Industrial visit every semester for the students of each branch. [Page 20]
+2. One-week workshop during the winter break after fifth semester on professional/ industry/ entrepreneurial orientation. [Page 20]
+3. Expert lecture per semester for each branch by inviting resource persons from domain-specific industry. [Page 20]",20,"20,65,151,152",0.831,YES,NO,5.53,0.008,85,94.9,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H08,hard,"Which Humanities & Social Science [HS] course has 0 lecture hours, 0 tutorial hours, and 2 practical hours per week, what semester is it in, and how many credits is it?","HS104 Design Thinking (L=0, T=0, P=2), Semester II, 1 credit.",16,"HS104 Design Thinking has 0 lecture hours, 0 tutorial hours, and 2 practical hours per week. It is in Semester II. It has 2 credits.",,"15,16,64,75",0.77,YES,NO,5.06,0.008,36,96.5,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H09,hard,"How are mid-semester tests counted in internal assessment, and what is the difference between the FF/F grade and the FR grade?","Internal assessment uses the two best out of three mid-semester tests (plus quizzes, assignments, class performance, attendance, viva-voce, and lab record). FF/F means fail due to obtained marks below cutoff (<40), while FR means fail due to shortage of attendance requiring the student to repeat the course.",21,"According to Passage 2 [Page 21 | sim=0.633], mid-semester tests (two best out of three) are counted as part of internal assessment.
+
+The FF/F grade is given due to obtained marks being less than the cutoff, while the FR grade is given due to shortage of attendance requiring the student to repeat the course.",21,"21,147,153",0.683,YES,NO,5.49,0.009,71,94.7,53.5,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,H10,hard,"How many Engineering Science [ES] courses and total ES credits are offered in Semester I, Semester II, and Semester III respectively?","Semester I: 2 courses, 8 credits (ES101: 5, ES103: 3); Semester II: 2 courses, 8 credits (ES102: 5, ES104: 3); Semester III: 2 courses, 6 credits (ES201: 3, ES203: 3).",17,"Here are the answers to the question:
+
+1. Number of ES courses in Semester I: 2
+2. Total ES credits in Semester I: 5
+3. Number of ES courses in Semester II: 4
+4. Total ES credits in Semester II: 9
+5. Number of ES courses in Semester III: 3
+6. Total ES credits in Semester III: 6",,"15,17,41",0.735,YES,NO,5.53,0.008,83,94.2,52.8,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,U01,unanswerable,What exact minimum attendance percentage is required to avoid receiving an FR grade?,I cannot find this in the provided document.,,I cannot find this in the provided document.,,"20,21,147",0.639,N/A,YES,4.73,0.01,10,102.5,48.6,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,U02,unanswerable,What annual tuition fee and hostel accommodation fee are recommended for this B.Tech AI&DS program?,I cannot find this in the provided document.,,I cannot find this in the provided document.,,"1,5,20,21",0.666,N/A,YES,4.74,0.008,10,102.1,44.0,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,U03,unanswerable,What minimum CGPA is required for campus placements and what is the expected starting salary package?,I cannot find this in the provided document.,,I cannot find this in the provided document.,,"5,21,147",0.623,N/A,YES,4.76,0.009,10,103.4,40.7,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,U04,unanswerable,What specific NVIDIA GPU VRAM and laptop RAM specs are mandated for students in this program?,I cannot find this in the provided document.,,I cannot find this in the provided document.,,"5,78,147,154",0.679,N/A,YES,4.77,0.009,10,103.6,36.9,2745.1,2745.1,,,
+baseline_chunk900,llama3.2:3b,900,4,U05,unanswerable,What monthly stipend amount is guaranteed during Summer Internship - I (EEC301) and Summer Internship - II (EEC403)?,I cannot find this in the provided document.,,I cannot find this in the provided document.,,"19,27,110,122",0.68,N/A,YES,4.78,0.009,10,102.3,34.3,2745.1,2745.1,,,
